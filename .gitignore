@@ -1,0 +1,14 @@
+# Compiled binary
+firewall.exe
+firewall
+
+# Generated files
+result.dat
+firewall.log
+
+# Build artifacts
+*.o
+build/
+
+# VS Code local settings
+.vscode/
